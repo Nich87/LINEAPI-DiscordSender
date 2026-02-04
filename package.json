@@ -10,7 +10,7 @@
   "author": "Reika87(Nich87)",
   "license": "ISC",
   "dependencies": {
-    "@line/bot-sdk": "^7.4.0",
+    "@line/bot-sdk": "^10.0.0",
     "axios": "^0.22.0",
     "express": "^4.17.1",
     "form-data": "^4.0.0"
